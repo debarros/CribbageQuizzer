@@ -1,0 +1,8 @@
+adopting pjdtools 0.14.0 in C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx1\.wt\cribbage\fxw (the pin names 0.13.0)
+step 1: the pin names pjdtools 0.14.0 and the lock follows it
+built C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx1\.envs\cribbage\e3c3307d78be: 94 files, Python 3.13.12
+step 3: rendered from C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx1/.envs/cribbage/e3c3307d78be: wrote C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx1\.wt\cribbage\fxw\.claude\rules\apparatus\numbers.md | wrote C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx1\.wt\cribbage\fxw\.claude\skills\apparatus-decide\SKILL.md | 7 file(s) written, 0 already as rendered
+step 4: the battery exited 1: CHANGED: 19 input(s) (17 in decision, 2 in text alone)
+pjdtools.adopt: step 4 failed: the battery did not pass; the changes stay in the worktree
+adopt exit 1
+06:07:13

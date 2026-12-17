@@ -1,0 +1,8 @@
+remote: pjdtools.gate: accepted 1 update(s)        
+remote: 
+remote: gate: landed 68a63196fa65 on main; trunk moved (direct, 60 ms)        
+remote: 
+To C:/Users/pjdeb/src/.hub/cribbage.git
+   7bef4b8..68a6319  HEAD -> main
+push exit 0
+land exit 0

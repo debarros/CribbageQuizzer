@@ -1,0 +1,19 @@
+commit exit 0  
+pjd land exit 0
+remote: pjdtools.gate: accepted 1 update(s)        
+remote: 
+remote: gate: landed 0ccfe0ee025c on main; trunk moved (direct, 75 ms)        
+remote: 
+To C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx1\.hub\cribbage.git
+   c953556..0ccfe0e  HEAD -> main
+push exit 0
+
+journal: {"time": "2026-12-17T06:08:18-05:00", "kind": "run-issued", "token": "0a8bca16b95c7e7666472e1e318b29b5", "command": "land", "tree": "C:\\Users\\pjdeb\\src\\.runs\\scratch\\claude\\s\\285858335342\\scratchpad\\fx1\\.wt\\cribbage\\fxw", "session_id": "e0000000-0000-4000-8000-00000000fe01"}
+journal: {"time": "2026-12-17T06:08:19-05:00", "kind": "landing", "ref": "refs/heads/main", "old": "c9535561968d5b063244bba35c536fd2787b3486", "new": "0ccfe0ee025c8644b522928fd40af10dbdf83d19"}
+journal: {"time": "2026-12-17T06:08:19-05:00", "kind": "render-check", "result": "same", "landed": "0ccfe0ee025c8644b522928fd40af10dbdf83d19"}
+journal: {"time": "2026-12-17T06:08:19-05:00", "kind": "trunk-moved", "rc": 0, "head": "0ccfe0ee025c8644b522928fd40af10dbdf83d19", "landed": "0ccfe0ee025c8644b522928fd40af10dbdf83d19", "how": "direct", "ms": 75}
+journal: {"time": "2026-12-17T06:08:20-05:00", "kind": "run-ended", "token": "0a8bca16b95c7e7666472e1e318b29b5", "exit": 0, "seconds": 1.293}
+journal: {"time": "2026-12-17T06:08:20-05:00", "kind": "run", "phase": "land", "command": "pjd land", "exit": 0, "seconds": 1.293, "session_id": "e0000000-0000-4000-8000-00000000fe01", "tree": "C:\\Users\\pjdeb\\src\\.runs\\scratch\\claude\\s\\285858335342\\scratchpad\\fx1\\.wt\\cribbage\\fxw", "token": "0a8bca16b95c7e7666472e1e318b29b5", "word": {"form": "plan", "plan": "C:\\Users\\pjdeb\\src\\.runs\\scra
+fxw 0ccfe0ee025c
+cribbage 0ccfe0ee025c
+exit 0

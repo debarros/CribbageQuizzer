@@ -1,0 +1,8 @@
+guard C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\env014\Lib\site-packages\pjdtools\hooks\guard.py
+root C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx1
+home C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\gh1
+worktree C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx1\.wt\cribbage\fxw
+
+== only call: a read in the worktree (Bash)
+   pass
+registration: none

@@ -1,0 +1,6 @@
+this session: 00ad0b50-e846-4219-b95e-5c6857be3be2
+  registered to cribbage: folder C:\Users\pjdeb\src\.wt\cribbage\cribbage-adopt-guard-coordinatio (worktree C:\Users\pjdeb\src\.wt\cribbage\cribbage-adopt-guard-coordinatio); starts 1, sources guard; last start 2026-12-17T15:22:57-05:00 (guard)
+  numbers: free none; posed none; no block held
+  inbox of cribbage: 0 notice(s)
+registered sessions: 1
+  00ad0b50 cribbage: C:\Users\pjdeb\src\.wt\cribbage\cribbage-adopt-guard-coordinatio; starts 1, last 2026-12-17T15:22:57-05:00; live (this session)

@@ -1,0 +1,9 @@
+form1_check.py on kit/plan-draft-4.md, sha256 057f0211140d871ac5c4dd6bb5333550ba2daca6fce598bf05c3a80b031a2455, by env014 (pjdtools 0.14.0's land.PLANNING and land.step_section)
+planning session: de6ad9b8-9181-4f7b-888f-c8278af58faa
+P0: section found, check 2 FAILS
+P1: section found, check 2 FAILS
+P4: section found, check 2 holds
+P5: section found, check 2 FAILS
+P6: section found, check 2 holds
+P7: section found, check 2 FAILS
+PG: section found, check 2 FAILS

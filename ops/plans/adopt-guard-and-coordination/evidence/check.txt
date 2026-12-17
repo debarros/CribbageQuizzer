@@ -1,0 +1,47 @@
+released C:\Users\pjdeb\src\.envs\cribbage\4bbec4431ca5\Scripts\python.exe
+released module C:\Users\pjdeb\src\.envs\cribbage\4bbec4431ca5\Lib\site-packages\pjdtools\hooks\inline_code.py
+candidate C:\Users\pjdeb\src\.envs\cribbage\ab466cf5f03b\Scripts\python.exe
+candidate module C:\Users\pjdeb\src\.envs\cribbage\ab466cf5f03b\Lib\site-packages\pjdtools\hooks\inline_code.py
+page C:\Users\pjdeb\src\.runs\cribbage\adopt-guard-and-coordination\x\replay.txt
+the rider's classes: recursive-rm, tmp-write, doubled-backslash
+
+2026-08-27T11:03:20 quiet -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/07ca73ec-ecc1-49a3-8974-3ee9aad23c0d.jsonl (main loop); T="$TEMP/autoload_probe" && rm -rf "$T" && mkdir -p "$T/R" && \
+2026-08-27T11:03:49 quiet -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/07ca73ec-ecc1-49a3-8974-3ee9aad23c0d.jsonl (main loop); rm -rf "$TEMP/autoload_probe"; echo "probe cleaned"
+2026-08-27T11:03:56 quiet -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/07ca73ec-ecc1-49a3-8974-3ee9aad23c0d.jsonl (main loop); rm -rf "$TEMP/autoload_probe" && echo "probe cleaned"; ls -a && echo "---R---" && ls R/
+2026-08-27T12:08:54 warn -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/07ca73ec-ecc1-49a3-8974-3ee9aad23c0d.jsonl (main loop); S="$TEMP/nofix" && rm -rf "$S" && mkdir -p "$S" && cp -r R "$S/" && cp app.R "$S/" && \
+2026-08-27T12:09:08 quiet -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/07ca73ec-ecc1-49a3-8974-3ee9aad23c0d.jsonl (main loop); cat > "$TEMP/nofix_check2.R" <<'EOF'
+2026-08-27T12:41:19 quiet -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/07ca73ec-ecc1-49a3-8974-3ee9aad23c0d/subagents/workflows/wf_9b0e8446-b3c/agent-a75fd639a23e449f7.jsonl (agent); SCRATCH="C:/Users/pjdeb/AppData/Local/Temp/claude/C--Users-pjdeb-Documents-CribbageQuizzer
+2026-08-27T12:42:27 quiet -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/07ca73ec-ecc1-49a3-8974-3ee9aad23c0d/subagents/workflows/wf_9b0e8446-b3c/agent-a75fd639a23e449f7.jsonl (agent); SCRATCH="C:/Users/pjdeb/AppData/Local/Temp/claude/C--Users-pjdeb-Documents-CribbageQuizzer
+2026-08-27T12:42:44 warn -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/07ca73ec-ecc1-49a3-8974-3ee9aad23c0d/subagents/workflows/wf_9b0e8446-b3c/agent-a75fd639a23e449f7.jsonl (agent); SCRATCH="C:/Users/pjdeb/AppData/Local/Temp/claude/C--Users-pjdeb-Documents-CribbageQuizzer
+2026-08-27T12:42:51 quiet -> warn  [tmp-write]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/07ca73ec-ecc1-49a3-8974-3ee9aad23c0d/subagents/workflows/wf_9b0e8446-b3c/agent-a539af3e22720e472.jsonl (agent); BS="C:/Users/pjdeb/AppData/Local/R/win-library/4.5/shiny/www/shared/bootstrap"
+2026-08-27T12:43:02 quiet -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/07ca73ec-ecc1-49a3-8974-3ee9aad23c0d/subagents/workflows/wf_9b0e8446-b3c/agent-a75fd639a23e449f7.jsonl (agent); SCRATCH="C:/Users/pjdeb/AppData/Local/Temp/claude/C--Users-pjdeb-Documents-CribbageQuizzer
+2026-08-27T12:43:07 quiet -> warn  [tmp-write]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/07ca73ec-ecc1-49a3-8974-3ee9aad23c0d/subagents/workflows/wf_9b0e8446-b3c/agent-a539af3e22720e472.jsonl (agent); cd "C:/Users/pjdeb/Documents/CribbageQuizzer" && nohup "/c/Program Files/R/R-4.5.2/bin/Rsc
+2026-11-10T13:02:05 quiet -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/39e4c9f6-50fe-4b84-843e-16ededbfcd99.jsonl (main loop); set -e
+2026-11-10T13:07:11 quiet -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/39e4c9f6-50fe-4b84-843e-16ededbfcd99.jsonl (main loop); set -e
+2026-11-10T13:19:51 quiet -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/39e4c9f6-50fe-4b84-843e-16ededbfcd99.jsonl (main loop); set -e
+2026-11-10T13:21:20 quiet -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/39e4c9f6-50fe-4b84-843e-16ededbfcd99.jsonl (main loop); set -e
+2026-11-10T13:27:51 quiet -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/39e4c9f6-50fe-4b84-843e-16ededbfcd99.jsonl (main loop); S=/c/Users/pjdeb/src/.runs/scratch/claude/01463faaa770a39f/39e4c9f6-50fe-4b84-843e-16ededb
+2026-11-10T13:29:54 quiet -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/39e4c9f6-50fe-4b84-843e-16ededbfcd99.jsonl (main loop); PLAN="C:/Users/pjdeb/.claude/plans/pasted-content-id-bab3-plan-cribbage-pi-humble-kite.md"
+2026-11-10T13:46:41 quiet -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/39e4c9f6-50fe-4b84-843e-16ededbfcd99.jsonl (main loop); PLAN="C:/Users/pjdeb/.claude/plans/pasted-content-id-bab3-plan-cribbage-pi-humble-kite.md"
+2026-11-10T13:51:09 quiet -> warn  [recursive-rm]  in the classes
+    C--Users-pjdeb-Documents-CribbageQuizzer/39e4c9f6-50fe-4b84-843e-16ededbfcd99.jsonl (main loop); PLAN="C:/Users/pjdeb/.claude/plans/pasted-content-id-bab3-plan-cribbage-pi-humble-kite.md"
+
+replay check: PASS: 19 changed input(s), 0 outside the rider; the page's count 19

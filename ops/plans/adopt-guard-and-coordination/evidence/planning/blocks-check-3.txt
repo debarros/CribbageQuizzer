@@ -1,0 +1,35 @@
+released C:\Users\pjdeb\src\.envs\cribbage\4bbec4431ca5\Scripts\python.exe
+candidate C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\env014\Scripts\python.exe
+guard C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\env014\Lib\site-packages\pjdtools\hooks\guard.py
+fixture C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx3
+
+ok S0.1   inline_code quiet -> quiet; guard pass
+ok S0.2   inline_code quiet -> quiet; guard pass
+ok S0.3   inline_code quiet -> quiet; guard pass
+ok S0.4   inline_code quiet -> quiet; guard pass
+ok S0.5   inline_code quiet -> quiet; guard pass
+ok P0.1   inline_code quiet -> quiet; guard pass
+ok P1.1   inline_code quiet -> quiet; guard pass
+ok P1.2   inline_code quiet -> quiet; guard pass
+ok P2.1   inline_code quiet -> quiet; guard pass
+ok P3.1   inline_code quiet -> quiet; guard pass
+ok P4.1   inline_code quiet -> quiet; guard pass
+ok P4.2   inline_code quiet -> quiet; guard pass
+ok P4.3   inline_code quiet -> quiet; guard pass
+ok P4.4   inline_code quiet -> quiet; guard pass
+ok P4.5   inline_code quiet -> quiet; guard pass
+ok P5.1   inline_code quiet -> quiet; guard pass
+ok P5.2   inline_code quiet -> quiet; guard pass
+ok P5.3   inline_code quiet -> quiet; guard pass
+ok P6.1   inline_code quiet -> quiet; guard pass
+ok P6.2   inline_code quiet -> quiet; guard pass
+ok P6.3   inline_code quiet -> quiet; guard pass
+ok P6.4   inline_code quiet -> quiet; guard pass
+ok P6.5   inline_code quiet -> quiet; guard pass
+ok P7.1   inline_code quiet -> quiet; guard pass
+ok P7.2   inline_code quiet -> quiet; guard pass
+ok P7.3   inline_code quiet -> quiet; guard pass
+ok PG.1   inline_code quiet -> quiet; guard pass
+
+registration: source guard
+blocks flagged: 0

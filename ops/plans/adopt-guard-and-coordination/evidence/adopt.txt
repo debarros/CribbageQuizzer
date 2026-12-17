@@ -1,0 +1,6 @@
+adopting pjdtools 0.14.0 in C:\Users\pjdeb\src\.wt\cribbage\cribbage-adopt-guard-coordinatio (the pin names 0.13.0)
+step 1: the pin names pjdtools 0.14.0 and the lock follows it
+built C:\Users\pjdeb\src\.envs\cribbage\ab466cf5f03b: 94 files, Python 3.13.12
+step 3: rendered from C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b: wrote C:\Users\pjdeb\src\.wt\cribbage\cribbage-adopt-guard-coordinatio\.claude\rules\apparatus\numbers.md | wrote C:\Users\pjdeb\src\.wt\cribbage\cribbage-adopt-guard-coordinatio\.claude\skills\apparatus-decide\SKILL.md | 7 file(s) written, 0 already as rendered
+step 4: the battery exited 1: CHANGED: 19 input(s) (17 in decision, 2 in text alone)
+pjdtools.adopt: step 4 failed: the battery did not pass; the changes stay in the worktree

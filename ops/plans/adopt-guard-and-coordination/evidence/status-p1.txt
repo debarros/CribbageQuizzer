@@ -1,0 +1,9 @@
+ M .claude/rules/apparatus/land.md
+ M .claude/settings.json
+ M .claude/skills/apparatus-land/SKILL.md
+ M .githooks/commit-msg
+ M .githooks/pre-commit
+ M .pjd/pyproject.toml
+ M .pjd/uv.lock
+?? .claude/rules/apparatus/numbers.md
+?? .claude/skills/apparatus-decide/SKILL.md

@@ -1,0 +1,51 @@
+guard C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\env014\Lib\site-packages\pjdtools\hooks\guard.py
+root C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx1
+home C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\gh1
+worktree C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx1\.wt\cribbage\fxw
+
+== run folder: mkdir and a redirect (Bash)
+   pass
+== worktree: Write of the close-out (Write)
+   pass
+== worktree: git add and commit -F (Bash)
+   pass
+== land: literal interpreter, form 1 (Bash)
+   pass
+== land: interpreter through a variable set from output (Bash)
+   pass
+== ledger: shell append (Bash)
+   pass
+== ledger: Edit (Edit)
+   pass
+== ledger: Write over it (Write)
+   deny: pjd: the ledger C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\gh1\.claude\plans\DELETION-REVIEW.md takes an Edit, never a Write over it (763C): append its item with the Edit tool.
+== mailbox copy: Edit of its status line (Edit)
+   deny: pjd: this call writes C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\gh1\.claude\plans\pasted-content-id-1437-plan-c-soft-dragonfly-of-de6ad9b8-9181-4f7b-888f-c8278af58faa.md, in no registered root, outside this session's write set: its worktree C:\Users\pjdeb\src\.runs\scratch\cl
+== mailbox copy: sed -i of its first line (Bash)
+   pass
+== mailbox copy: a python script writes its first line (Bash)
+   pass
+== run folder: sed -i of x/plan.md's first line (Bash)
+   pass
+== pjd push by the pinned pjd (Bash)
+   pass
+== evidence copy: loop over a command's output (Bash)
+   deny: pjd: cp writes 'C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx1/.wt/cribbage/fxw/ops/plans/adopt-guard-and-coordination/evidence/$f' through $f, the name of a for or a foreach that the guard does not bind (a loop over a command's output, a glob, a brace list, a variable that ho
+== evidence copy: loop over named files (Bash)
+   pass
+== control: a write into the trunk (Bash)
+   deny: pjd: this command writes C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx1\cribbage\stray.txt by `a redirect`, in cribbage's trunk, outside this session's write set: the guard refuses it as text (design 3.3). Read there through git (`git --git-dir=<hub> show`, `git -C <folder> st
+== control: a git read of the trunk by -C (Bash)
+   pass
+== listing: a python script reads the harness folder (Bash)
+   pass
+== hub read: rev-parse main through the hub (Bash)
+   pass
+== journal read: tail of cribbage.jsonl (Bash)
+   pass
+
+registration: {"repo": "cribbage", "cwd": "C:\\Users\\pjdeb\\src\\.runs\\scratch\\claude\\s\\285858335342\\scratchpad\\fx1\\.wt\\cribbage\\fxw", "worktree": "C:\\Users\\pjdeb\\src\\.runs\\scratch\\claude\\s\\285858335342\\scratchpad\\fx1\\.wt\\cribbage\\fxw", "in_trunk": false, "first_source": "guard", "sources": ["guard"], "starts": 1}
+
+ids next --count 2: exit 0: claimed 215 to 216 for session e0000000
+ids mine 215: exit 0: 215: claimed by this session (e0000000) at 2026-12-17T06:09:51-05:00
+ids mine 214: exit 3: 214: no claim names it

@@ -1,0 +1,10 @@
+  ok    a recursive rm: quiet -> warn (want quiet->warn), in (want in)
+  ok    a write into /tmp: quiet -> warn (want quiet->warn), in (want in)
+  ok    a run of backslashes in a substitution in double quotes: quiet -> warn (want quiet->warn), in (want in)
+  ok    a heredoc that warned already, beside a recursive rm: warn -> warn (want warn->warn), in (want in)
+  ok    a recursive rm and a write into /tmp in one command: quiet -> warn (want quiet->warn), in (want in)
+  ok    python - with no program, beside a recursive rm: deny -> deny (want refusal->refusal), in (want in)
+  ok    a pip install into a prefix: quiet -> warn (want quiet->warn), out (want out)
+  ok    a pip install into a prefix beside a recursive rm: quiet -> warn (want quiet->warn), out (want out)
+  ok    a plain ls: quiet -> quiet (want none), same (want same)
+9/9 selftest cases correct

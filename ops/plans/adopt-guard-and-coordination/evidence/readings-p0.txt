@@ -1,0 +1,12 @@
+toplevel: C:/Users/pjdeb/src/.wt/cribbage/cribbage-adopt-guard-coordinatio
+base: 7bef4b873a5ac8b88c9a4c0a9fc5cec4fcfcc6de
+HEAD: 7bef4b873a5ac8b88c9a4c0a9fc5cec4fcfcc6de
+planned at: 7bef4b8
+branch: wt/cribbage-adopt-guard-coordinatio
+status lines: 0
+session: 00ad0b50-e846-4219-b95e-5c6857be3be2
+transcript: C:/Users/pjdeb/.claude/projects/C--Users-pjdeb-src--wt-cribbage-cribbage-adopt-guard-coordinatio/00ad0b50-e846-4219-b95e-5c6857be3be2.jsonl
+transcript version: 2.1.347
+desktop app: 19.28495.1
+pin: dependencies = ["pjdtools==0.13.0"]
+holds: 0

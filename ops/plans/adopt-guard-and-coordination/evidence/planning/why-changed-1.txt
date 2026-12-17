@@ -1,0 +1,39 @@
+2026-08-27T12:42:51 quiet -> warn: BS="C:/Users/pjdeb/AppData/Local/R/win-library/4.5/shiny/www/shared/bo
+    candidate: command writing into /tmp carries a redirect into `/tmp/media.txt` on line 3, in Git Bash's `/tmp`, the Windows user's temp folder, which is no session's scratc
+2026-08-27T12:43:07 quiet -> warn: cd "C:/Users/pjdeb/Documents/CribbageQuizzer" && nohup "/c/Program Fil
+    candidate: command writing into /tmp carries a redirect into `/tmp/cq.log` on line 1, in Git Bash's `/tmp`, the Windows user's temp folder, which is no session's scratchpa
+2026-08-27T12:41:19 quiet -> warn: SCRATCH="C:/Users/pjdeb/AppData/Local/Temp/claude/C--Users-pjdeb-Docum
+    candidate: recursive `rm` carries `rm -rf $SCRATCH/proj` on line 2, which removes its targets and everything under them — pjdtools's PITFALLS.md pitfall 3
+2026-08-27T12:42:27 quiet -> warn: SCRATCH="C:/Users/pjdeb/AppData/Local/Temp/claude/C--Users-pjdeb-Docum
+    candidate: recursive `rm` carries `rm -rf $SCRATCH/real` on line 3, which removes its targets and everything under them — pjdtools's PITFALLS.md pitfall 3
+2026-08-27T12:42:44 warn -> warn: SCRATCH="C:/Users/pjdeb/AppData/Local/Temp/claude/C--Users-pjdeb-Docum
+    candidate: heredoc carries triple quotes -- the shell's quote tracking and Python's disagree; `rm -rf $SCRATCH/narrow` on line 7, which removes its targets and everything 
+2026-08-27T12:43:02 quiet -> warn: SCRATCH="C:/Users/pjdeb/AppData/Local/Temp/claude/C--Users-pjdeb-Docum
+    candidate: recursive `rm` carries `rm -rf $SCRATCH/head` on line 2, which removes its targets and everything under them, and 1 more such command — pjdtools's PITFALLS.md p
+2026-08-27T11:03:20 quiet -> warn: T="$TEMP/autoload_probe" && rm -rf "$T" && mkdir -p "$T/R" && \
+    candidate: recursive `rm` carries `rm -rf $T` on line 1, which removes its targets and everything under them — pjdtools's PITFALLS.md pitfall 3
+2026-08-27T11:03:49 quiet -> warn: rm -rf "$TEMP/autoload_probe"; echo "probe cleaned"
+    candidate: recursive `rm` carries `rm -rf $TEMP/autoload_probe` on line 1, which removes its targets and everything under them — pjdtools's PITFALLS.md pitfall 3
+2026-08-27T11:03:56 quiet -> warn: rm -rf "$TEMP/autoload_probe" && echo "probe cleaned"; ls -a && echo "
+    candidate: recursive `rm` carries `rm -rf $TEMP/autoload_probe` on line 1, which removes its targets and everything under them — pjdtools's PITFALLS.md pitfall 3
+2026-08-27T12:08:54 warn -> warn: S="$TEMP/nofix" && rm -rf "$S" && mkdir -p "$S" && cp -r R "$S/" && cp
+    candidate: heredoc carries triple quotes -- the shell's quote tracking and Python's disagree; `rm -rf $S` on line 1, which removes its targets and everything under them — 
+2026-08-27T12:09:08 quiet -> warn: cat > "$TEMP/nofix_check2.R" <<'EOF'
+    candidate: recursive `rm` carries `rm -rf $TEMP/nofix` on line 15, which removes its targets and everything under them — pjdtools's PITFALLS.md pitfall 3
+2026-11-10T13:02:05 quiet -> warn: set -e
+    candidate: recursive `rm` carries `rm -rf $SCR/crlf` on line 3, which removes its targets and everything under them — pjdtools's PITFALLS.md pitfall 3
+2026-11-10T13:07:11 quiet -> warn: set -e
+    candidate: recursive `rm` carries `rm -rf $S/root` on line 6, which removes its targets and everything under them — pjdtools's PITFALLS.md pitfall 3
+2026-11-10T13:19:51 quiet -> warn: set -e
+    candidate: recursive `rm` carries `rm -rf .claude .githooks` on line 9, which removes its targets and everything under them — pjdtools's PITFALLS.md pitfall 3
+2026-11-10T13:21:20 quiet -> warn: set -e
+    candidate: recursive `rm` carries `rm -rf $S/stage` on line 3, which removes its targets and everything under them — pjdtools's PITFALLS.md pitfall 3
+2026-11-10T13:27:51 quiet -> warn: S=/c/Users/pjdeb/src/.runs/scratch/claude/01463faaa770a39f/39e4c9f6-50
+    candidate: recursive `rm` carries `rm -rf $S/xtest` on line 5, which removes its targets and everything under them — pjdtools's PITFALLS.md pitfall 3
+2026-11-10T13:29:54 quiet -> warn: PLAN="C:/Users/pjdeb/.claude/plans/pasted-content-id-bab3-plan-cribbag
+    candidate: recursive `rm` carries `rm -rf $S/xtest2` on line 9, which removes its targets and everything under them — pjdtools's PITFALLS.md pitfall 3
+2026-11-10T13:46:41 quiet -> warn: PLAN="C:/Users/pjdeb/.claude/plans/pasted-content-id-bab3-plan-cribbag
+    candidate: recursive `rm` carries `rm -rf $S/xtest3` on line 8, which removes its targets and everything under them — pjdtools's PITFALLS.md pitfall 3
+2026-11-10T13:51:09 quiet -> warn: PLAN="C:/Users/pjdeb/.claude/plans/pasted-content-id-bab3-plan-cribbag
+    candidate: recursive `rm` carries `rm -rf $S/xtest4` on line 12, which removes its targets and everything under them — pjdtools's PITFALLS.md pitfall 3
+19 changed

@@ -1,0 +1,12 @@
+M	.claude/rules/apparatus/land.md
+A	.claude/rules/apparatus/numbers.md
+M	.claude/settings.json
+A	.claude/skills/apparatus-decide/SKILL.md
+M	.claude/skills/apparatus-land/SKILL.md
+M	.githooks/commit-msg
+M	.githooks/pre-commit
+M	.pjd/pyproject.toml
+M	.pjd/uv.lock
+M	CLAUDE.md
+M	ops/memory/MEMORY.md
+M	ops/memory/cribbage-pin-plan.md

@@ -1,0 +1,284 @@
+fixture plan C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx5\home\.claude\plans\fx-plan.md sha256 ae25be562b4c729024862d3b112d908532eea4970cd21225c37fd0be5ffc23e3
+
+===== P0 block (exit 0, 1.1 s)
+test -e "$X/plan.md" && echo "STOP: $X/plan.md exists: P0 ran already; nothing written" && exit 1
+--- output
+toplevel C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx5/.wt/cribbage/fxw
+plan sha256 ae25be562b4c729024862d3b112d908532eea4970cd21225c37fd0be5ffc23e3
+toplevel: C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx5/.wt/cribbage/fxw
+base: 51566e84641bf30667f7182879fa254982c79c49
+HEAD: 51566e84641bf30667f7182879fa254982c79c49
+planned at: 51566e8
+branch: wt/fxw
+status lines: 0
+session: e0000000-0000-4000-8000-00000000fe0a
+transcript: C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx5/home/.claude/projects/fxexec2/e0000000-0000-4000-8000-00000000fe0a.jsonl
+transcript version: 2.1.347
+desktop app: fixture
+pin: dependencies = ["pjdtools==0.13.0"]
+holds: 0
+extract exit 0
+messages exit 0
+wrote C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx5\.runs\cribbage\adopt-guard-and-coordination\x\sums.txt  (15 lines)
+run/check_replay.py: OK
+run/privacy.py: OK
+run/status.py: OK
+run/journal_lines.py: OK
+run/items.py: OK
+run/closeout.py: OK
+run/aside.py: OK
+run/form1_probe.py: OK
+c1/CLAUDE.md: OK
+c1/ops/memory/cribbage-pin-plan.md: OK
+c1/ops/memory/MEMORY.md: OK
+c2/ops/memory/cribbage-adopt-guard-plan.md: OK
+c2/ops/memory/MEMORY.md: OK
+msg/M1.txt: OK
+msg/M2.txt: OK
+planning pages copied
+wrote C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx5\.runs\cribbage\adopt-guard-and-coordination\x\sums-planning.txt  (8 lines)
+adopt-fx1.txt: OK
+guard-fx1-1.txt: OK
+guard-fx1-2.txt: OK
+guard-fx1-3.txt: OK
+land-fx1-F1.txt: OK
+replay-1.txt: OK
+replay-3.txt: OK
+why-changed-1.txt: OK
+
+===== P1 block (exit 0, 18.2 s)
+test -e "$X/adopt-exit.txt" && echo "STOP: $X/adopt-exit.txt exists: P1 ran already, and a run again is PJ's call at a stop (section 0)" && exit 1
+--- output
+aside: 0 set aside
+old lock d374da1891ab
+adopting pjdtools 0.14.0 in C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx5\.wt\cribbage\fxw (the pin names 0.13.0)
+step 1: the pin names pjdtools 0.14.0 and the lock follows it
+built C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx5\.envs\cribbage\00ecb2168d08: 94 files, Python 3.13.12
+step 3: rendered from C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx5/.envs/cribbage/00ecb2168d08: wrote C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx5\.wt\cribbage\fxw\.claude\rules\apparatus\numbers.md | wrote C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx5\.wt\cribbage\fxw\.claude\skills\apparatus-decide\SKILL.md | 7 file(s) written, 0 already as rendered
+step 4: the battery exited 1: CHANGED: 19 input(s) (17 in decision, 2 in text alone)
+pjdtools.adopt: step 4 failed: the battery did not pass; the changes stay in the worktree
+adopt exit 1
+wrote C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx5\.runs\cribbage\adopt-guard-and-coordination\x\expected-p1.txt  (9 lines)
+the worktree holds the nine paths
+new lock 00ecb2168d08
+pjdtools-0.14.0.dist-info
+1
+
+===== P2 block (exit 0, 35.8 s)
+python -I -B "$X/stage/run/aside.py" "$X" "$X/check-selftest.txt" "$X/replay.txt" "$X/replay-console.txt" "$X/replay-exit.txt" "$X/check.txt" "$X/check-console.
+--- output
+aside: 0 set aside
+9/9 selftest cases correct
+CHANGED: 19 input(s) (17 in decision, 2 in text alone)
+replay exit 1
+replay check: PASS: 19 changed input(s), 0 outside the rider; the page's count 19
+check exit 0
+
+===== P3 block (exit 0, 0.3 s)
+cp -r "$X/stage/c1/." . && echo copied
+--- output
+copied
+same CLAUDE.md
+same ops/memory/cribbage-pin-plan.md
+same ops/memory/MEMORY.md
+wrote C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx5\.runs\cribbage\adopt-guard-and-coordination\x\expected-p3.txt  (12 lines)
+the worktree holds the twelve paths
+
+===== P4 block (exit 0, 0.9 s)
+python -I -B "$X/stage/run/aside.py" "$X" "$X/form1-probe.txt"
+--- output
+aside: 0 set aside
+form 1 P4: ok (the approval at line 2 of the planning session a0000000-0000-4000-8000-00000000fa02's transcript, sha256 ae25be562b4c729024862d3b112d908532eea4970cd21225c37fd0be5ffc23e3)
+form 1 P6: ok (the approval at line 2 of the planning session a0000000-0000-4000-8000-00000000fa02's transcript, sha256 ae25be562b4c729024862d3b112d908532eea4970cd21225c37fd0be5ffc23e3)
+form 1 probe: ok
+probe exit 0
+
+===== P4 block (exit 0, 0.7 s)
+python -I -B "$X/stage/run/aside.py" "$X" "$X/privacy-c1.txt" "$X/privacy-c1-console.txt" "$X/m1.txt" "$X/c1.hash" "$X/c1-files.txt"
+--- output
+aside: 0 set aside
+privacy: PASS (12 staged file(s), 3 pattern(s))
+wrote C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx5\.runs\cribbage\adopt-guard-and-coordination\x\m1.txt  (10 lines)
+80b274d3f6a489d3821592d67b3c96ba3db23504
+12
+0
+
+===== P4 block (exit 0, 2.1 s)
+[ "$(GIT_OPTIONAL_LOCKS=0 git --git-dir=C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx5/.hub/cribbage.git rev-parse main)" != "$(cat "$X/c
+--- output
+aside: 0 set aside
+remote: pjdtools.gate: accepted 1 update(s)        
+remote: 
+remote: gate: landed 80b274d3f6a4 on main; trunk moved (direct, 55 ms)        
+remote: 
+To C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx5\.hub\cribbage.git
+   51566e8..80b274d  HEAD -> main
+push exit 0
+land exit 0
+
+===== P4 block (exit 0, 0.2 s)
+python -I -B "$X/stage/run/journal_lines.py" "$(cat "$X/start-time.txt")" C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx5/.coord/journal/c
+--- output
+2026-12-17T14:38:46-05:00 env-built {"env": "C:\\Users\\pjdeb\\src\\.runs\\scratch\\claude\\s\\285858335342\\scratchpad\\fx5\\.envs\\cribbage\\00ecb2168d08", "lockhash12": "00ecb2168d08", "python": "C:\\Users\\pjdeb\\AppData\\Local\\Programs\\Python\\Python313\\python.exe", "python_version": "3.13.12", "uv": "uv 0.13.7 (316c827e0 2026-11-03 x86_64-pc-windows-msvc)", "project": "C:\\Users\\pjdeb\\src\\.runs\\scratch\\claude\\s\\285858335342\\scratchpad\\fx5\\.wt\\cribbage\\fxw\\.pjd", "files": 94, "files_sha256": "ed917fee35fb5831fd2ae9e6e7faba2b1aa1c3e2df6f56a4c1f58f92c0d34f85"}
+2026-12-17T14:39:03-05:00 run {"command": "battery", "tree": "C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx5/.wt/cribbage/fxw", "exit": 1, "seconds": 17.1, "state": []}
+2026-12-17T14:39:03-05:00 adopt {"landed": false, "from": "0.13.0", "to": "0.14.0", "lockhash12": "00ecb2168d08", "battery": 1, "tree": "C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx5/.wt/cribbage/fxw"}
+2026-12-17T14:39:42-05:00 run-issued {"token": "db494fb5ae06feb9c113663df1312111", "command": "land", "tree": "C:\\Users\\pjdeb\\src\\.runs\\scratch\\claude\\s\\285858335342\\scratchpad\\fx5\\.wt\\cribbage\\fxw", "session_id": "e0000000-0000-4000-8000-00000000fe0a"}
+2026-12-17T14:39:43-05:00 landing {"ref": "refs/heads/main", "old": "51566e84641bf30667f7182879fa254982c79c49", "new": "80b274d3f6a489d3821592d67b3c96ba3db23504"}
+2026-12-17T14:39:43-05:00 render-check {"result": "same", "detail": "0 of 7 rendered file(s) differ in C:\\Users\\pjdeb\\src\\.runs\\scratch\\claude\\s\\285858335342\\scratchpad\\fx5\\.runs\\cribbage\\gate\\20261217T143943-0500-ucbb314e\\tree", "landed": "80b274d3f6a489d3821592d67b3c96ba3db23504"}
+2026-12-17T14:39:43-05:00 trunk-moved {"rc": 0, "head": "80b274d3f6a489d3821592d67b3c96ba3db23504", "landed": "80b274d3f6a489d3821592d67b3c96ba3db23504", "how": "direct", "ms": 55, "detail": ""}
+2026-12-17T14:39:43-05:00 run-ended {"token": "db494fb5ae06feb9c113663df1312111", "exit": 0, "seconds": 1.328}
+2026-12-17T14:39:43-05:00 run {"phase": "land", "command": "pjd land", "exit": 0, "seconds": 1.328, "session_id": "e0000000-0000-4000-8000-00000000fe0a", "tree": "C:\\Users\\pjdeb\\src\\.runs\\scratch\\claude\\s\\285858335342\\scratchpad\\fx5\\.wt\\cribbage\\fxw", "token": "db494fb5ae06feb9c113663df1312111", "word": {"form": "plan", "plan": "C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx5/home/.claude/plans/fx-plan.md", "step": "P4", "sha256": "ae25be562b4c729024862d3b112d908532eea4970cd21225c37fd0be5ffc23e3", "planning_session": "a0000000-0000-4000-8000-00000000fa02", "approval_line": 2}, "landed": "80b274d3f6a489d3821592d67b3c96ba3db23504", "claims_ended": [], "at": "2026-12-17T14:39:43.709769-05:
+journal: 9 line(s) since 2026-12-17T14:38:45-05:00
+name = "pjdtools"
+version = "0.14.0"
+hub main 80b274d3f6a489d3821592d67b3c96ba3db23504, C1 80b274d3f6a489d3821592d67b3c96ba3db23504
+
+===== P5 block (exit 0, 0.2 s)
+python -I -B "$X/stage/run/aside.py" "$X" "$X/takeup-1.txt" "$X/whoami-1.txt"
+--- output
+aside: 0 set aside
+this session: e0000000-0000-4000-8000-00000000fe0a
+  no registration names it; the next start registers it
+  numbers: free none; posed none; no block held
+registered sessions: 0
+
+===== P5 block (exit 0, 60.0 s)
+sleep 60
+--- output
+
+
+===== P5 block (exit 0, 0.2 s)
+python -I -B "$X/stage/run/aside.py" "$X" "$X/takeup-2.txt" "$X/whoami-2.txt"
+--- output
+aside: 0 set aside
+this session: e0000000-0000-4000-8000-00000000fe0a
+  no registration names it; the next start registers it
+  numbers: free none; posed none; no block held
+registered sessions: 0
+
+===== P6 block (exit 0, 0.2 s)
+python -I -B "$X/stage/run/aside.py" "$X" "$X/closeout-console.txt" ops/plans/adopt-guard-and-coordination
+--- output
+aside: 0 set aside
+copied
+closeout exit 0
+closeout: wrote ops\plans\adopt-guard-and-coordination\closeout.md, 14 evidence file(s) and 8 planning page(s)
+ M ops/memory/MEMORY.md
+?? ops/memory/cribbage-adopt-guard-plan.md
+?? ops/plans/adopt-guard-and-coordination/closeout.md
+?? ops/plans/adopt-guard-and-coordination/evidence/adopt.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/adopted.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/c1-files.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/check-selftest.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/check.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/form1-probe.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/journal-c1.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/land-c1.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/planning/adopt-fx1.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/planning/guard-fx1-1.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/planning/guard-fx1-2.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/planning/guard-fx1-3.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/planning/land-fx1-F1.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/planning/replay-1.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/planning/replay-3.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/planning/why-changed-1.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/privacy-c1.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/readings-p0.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/replay.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/status-p1.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/whoami-1.txt
+?? ops/plans/adopt-guard-and-coordination/evidence/whoami-2.txt
+
+===== P6 block (exit 0, 0.8 s)
+test -f ops/plans/adopt-guard-and-coordination/closeout.md || { echo "STOP: no close-out in the worktree"; exit 1; }
+--- output
+aside: 0 set aside
+privacy: PASS (25 staged file(s), 3 pattern(s))
+wrote C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx5\.runs\cribbage\adopt-guard-and-coordination\x\m2.txt  (10 lines)
+ebb3cea3c44352f56a7e249e3e50e1ad7f60735f
+M	ops/memory/MEMORY.md
+A	ops/memory/cribbage-adopt-guard-plan.md
+A	ops/plans/adopt-guard-and-coordination/closeout.md
+A	ops/plans/adopt-guard-and-coordination/evidence/adopt.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/adopted.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/c1-files.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/check-selftest.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/check.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/form1-probe.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/journal-c1.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/land-c1.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/planning/adopt-fx1.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/planning/guard-fx1-1.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/planning/guard-fx1-2.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/planning/guard-fx1-3.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/planning/land-fx1-F1.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/planning/replay-1.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/planning/replay-3.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/planning/why-changed-1.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/privacy-c1.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/readings-p0.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/replay.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/status-p1.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/whoami-1.txt
+A	ops/plans/adopt-guard-and-coordination/evidence/whoami-2.txt
+0
+
+===== P6 block (exit 0, 2.0 s)
+[ "$(GIT_OPTIONAL_LOCKS=0 git --git-dir=C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx5/.hub/cribbage.git rev-parse main)" != "$(cat "$X/c
+--- output
+aside: 0 set aside
+remote: pjdtools.gate: accepted 1 update(s)        
+remote: 
+remote: gate: landed ebb3cea3c443 on main; trunk moved (direct, 59 ms)        
+remote: 
+To C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx5\.hub\cribbage.git
+   80b274d..ebb3cea  HEAD -> main
+push exit 0
+land exit 0
+
+===== P6 block (exit 0, 0.2 s)
+python -I -B "$X/stage/run/journal_lines.py" "$(cat "$X/start-time.txt")" C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx5/.coord/journal/c
+--- output
+2026-12-17T14:39:43-05:00 landing {"ref": "refs/heads/main", "old": "51566e84641bf30667f7182879fa254982c79c49", "new": "80b274d3f6a489d3821592d67b3c96ba3db23504"}
+2026-12-17T14:39:43-05:00 render-check {"result": "same", "detail": "0 of 7 rendered file(s) differ in C:\\Users\\pjdeb\\src\\.runs\\scratch\\claude\\s\\285858335342\\scratchpad\\fx5\\.runs\\cribbage\\gate\\20261217T143943-0500-ucbb314e\\tree", "landed": "80b274d3f6a489d3821592d67b3c96ba3db23504"}
+2026-12-17T14:39:43-05:00 trunk-moved {"rc": 0, "head": "80b274d3f6a489d3821592d67b3c96ba3db23504", "landed": "80b274d3f6a489d3821592d67b3c96ba3db23504", "how": "direct", "ms": 55, "detail": ""}
+2026-12-17T14:39:43-05:00 run-ended {"token": "db494fb5ae06feb9c113663df1312111", "exit": 0, "seconds": 1.328}
+2026-12-17T14:39:43-05:00 run {"phase": "land", "command": "pjd land", "exit": 0, "seconds": 1.328, "session_id": "e0000000-0000-4000-8000-00000000fe0a", "tree": "C:\\Users\\pjdeb\\src\\.runs\\scratch\\claude\\s\\285858335342\\scratchpad\\fx5\\.wt\\cribbage\\fxw", "token": "db494fb5ae06feb9c113663df1312111", "word": {"form": "plan", "plan": "C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx5/home/.claude/plans/fx-plan.md", "step": "P4", "sha256": "ae25be562b4c729024862d3b112d908532eea4970cd21225c37fd0be5ffc23e3", "planning_session": "a0000000-0000-4000-8000-00000000fa02", "approval_line": 2}, "landed": "80b274d3f6a489d3821592d67b3c96ba3db23504", "claims_ended": [], "at": "2026-12-17T14:39:43.709769-05:
+2026-12-17T14:40:45-05:00 run-issued {"token": "05ccfce135b156de7e19415e267a52de", "command": "land", "tree": "C:\\Users\\pjdeb\\src\\.runs\\scratch\\claude\\s\\285858335342\\scratchpad\\fx5\\.wt\\cribbage\\fxw", "session_id": "e0000000-0000-4000-8000-00000000fe0a"}
+2026-12-17T14:40:46-05:00 landing {"ref": "refs/heads/main", "old": "80b274d3f6a489d3821592d67b3c96ba3db23504", "new": "ebb3cea3c44352f56a7e249e3e50e1ad7f60735f"}
+2026-12-17T14:40:47-05:00 render-check {"result": "same", "detail": "0 of 7 rendered file(s) differ in C:\\Users\\pjdeb\\src\\.runs\\scratch\\claude\\s\\285858335342\\scratchpad\\fx5\\.runs\\cribbage\\gate\\20261217T144046-0500-t3ym1olw\\tree", "landed": "ebb3cea3c44352f56a7e249e3e50e1ad7f60735f"}
+2026-12-17T14:40:47-05:00 trunk-moved {"rc": 0, "head": "ebb3cea3c44352f56a7e249e3e50e1ad7f60735f", "landed": "ebb3cea3c44352f56a7e249e3e50e1ad7f60735f", "how": "direct", "ms": 59, "detail": ""}
+2026-12-17T14:40:47-05:00 run-ended {"token": "05ccfce135b156de7e19415e267a52de", "exit": 0, "seconds": 1.376}
+2026-12-17T14:40:47-05:00 run {"phase": "land", "command": "pjd land", "exit": 0, "seconds": 1.376, "session_id": "e0000000-0000-4000-8000-00000000fe0a", "tree": "C:\\Users\\pjdeb\\src\\.runs\\scratch\\claude\\s\\285858335342\\scratchpad\\fx5\\.wt\\cribbage\\fxw", "token": "05ccfce135b156de7e19415e267a52de", "word": {"form": "plan", "plan": "C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx5/home/.claude/plans/fx-plan.md", "step": "P6", "sha256": "ae25be562b4c729024862d3b112d908532eea4970cd21225c37fd0be5ffc23e3", "planning_session": "a0000000-0000-4000-8000-00000000fa02", "approval_line": 2}, "landed": "ebb3cea3c44352f56a7e249e3e50e1ad7f60735f", "claims_ended": [], "at": "2026-12-17T14:40:47.443142-05:
+journal: 15 line(s) since 2026-12-17T14:38:45-05:00
+hub main ebb3cea3c44352f56a7e249e3e50e1ad7f60735f, C2 ebb3cea3c44352f56a7e249e3e50e1ad7f60735f
+the close-out is on main
+
+===== P7 block (exit 0, 1.7 s)
+python -I -B "$X/stage/run/aside.py" "$X" "$X/sizes.txt"
+--- output
+aside: 0 set aside
+412	C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx5/.runs/cribbage/adopt-guard-and-coordination/
+51970	C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/
+6	C:/Users/pjdeb/src/.runs/scratch/claude/a045924b09f0ebdf/de6ad9b8-9181-4f7b-888f-c8278af58faa/
+8	C:/Users/pjdeb/src/.runs/scratch/claude/cache-break-state-de6ad9b8-9181-4f7b-888f-c8278af58faa.json
+0	C:/Users/pjdeb/src/.runs/scratch/claude/s/409772519112/
+du: cannot access 'C:/Users/pjdeb/src/.runs/scratch/claude/*/e0000000-0000-4000-8000-00000000fe0a/': No such file or directory
+du: cannot access 'C:/Users/pjdeb/src/.runs/scratch/claude/cache-break-state-e0000000-0000-4000-8000-00000000fe0a.json': No such file or directory
+
+===== P7 block (exit 0, 0.3 s)
+python -I -B "$X/stage/run/aside.py" "$X" "$X/items.md"
+--- output
+aside: 0 set aside
+items 307 to 309 after 306
+verify: PASS: items 307, 308, 309 each stand once, and the ledger holds their text
+items exit 0
+
+===== P7 block (exit 0, 0.1 s)
+printf '> **Status: EXECUTED %s as %s..%s; do not re-execute.**\n' "$(date +%F)" "$(cut -c1-7 "$X/base.txt")" "$(cut -c1-7 "$X/c2.hash")" > "$X/executed-line.tx
+--- output
+C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx5\.runs\cribbage\adopt-guard-and-coordination\x\plan.md: > **Status: EXECUTED 2026-12-17 as 51566e8..ebb3cea; do not re-execute.**
+C:\Users\pjdeb\src\.runs\scratch\claude\s\285858335342\scratchpad\fx5\home\.claude\plans\fx-plan.md: > **Status: EXECUTED 2026-12-17 as 51566e8..ebb3cea; do not re-execute.**
+ae25be562b4c729024862d3b112d908532eea4970cd21225c37fd0be5ffc23e3 *C:/Users/pjdeb/src/.runs/scratch/claude/s/285858335342/scratchpad/fx5/.runs/cribbage/adopt-guard-and-coordination/x/plan.md
+
+steps run: P0 P1 P2 P3 P4 P5 P6 P7
