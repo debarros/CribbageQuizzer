@@ -1,10 +1,21 @@
 #!/bin/sh
-# The commit-msg shim of cribbage, rendered by pjdtools.render v2 from pjdtools 0.13.0; do not edit by hand.
+# The commit-msg shim of cribbage, rendered by pjdtools.render v4 from pjdtools 0.14.0; do not edit by hand.
 # It runs pjdtools.hooks.commit_msg from the repository's pinned environment; when that environment is not
-# built it refuses the commit and names the command that builds it.
-PY="C:/Users/pjdeb/src/.envs/cribbage/4bbec4431ca5/Scripts/python.exe"
+# built it refuses the commit and names the command that builds it: from the checkout's own .pjd when that
+# .pjd holds the lock that this shim was rendered from (an unconverted clone, an adoption's worktree), else
+# from the trunk's .pjd (a repository that the commit-msg route sends here holds no .pjd, or another's lock) when the
+# trunk's lock is the one; when neither lock is, it names none and says so, as the bootstrap does (item 4).
+PY="C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b/Scripts/python.exe"
 if [ ! -f "$PY" ]; then
-    echo "commit-msg: the pinned environment $PY is not built; run: python -I -m pjdtools.env build cribbage" >&2
+    P="$(git rev-parse --show-toplevel)/.pjd"
+    PQ="$(printf '%s' "$P" | sed "s/'/''/g")"
+    if [ "$(sha256sum "$P/uv.lock" 2>/dev/null | cut -c1-12)" = "ab466cf5f03b" ]; then
+        echo "commit-msg: the pinned environment $PY is not built; in Windows PowerShell 5.1 run: \$env:UV_PROJECT_ENVIRONMENT='C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b'; uv sync --locked --project '$PQ' --python 'C:/Users/pjdeb/AppData/Local/Programs/Python/Python313/python.exe'; Remove-Item Env:UV_PROJECT_ENVIRONMENT; C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b/Scripts/python.exe -I -m pjdtools.env build cribbage --project '$PQ'" >&2
+    elif T="$(sha256sum "C:/Users/pjdeb/src/cribbage/.pjd/uv.lock" 2>/dev/null | cut -c1-12)"; [ "$T" = "ab466cf5f03b" ]; then
+        echo "commit-msg: the pinned environment $PY is not built; in Windows PowerShell 5.1 run: \$env:UV_PROJECT_ENVIRONMENT='C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b'; uv sync --locked --project 'C:/Users/pjdeb/src/cribbage/.pjd' --python 'C:/Users/pjdeb/AppData/Local/Programs/Python/Python313/python.exe'; Remove-Item Env:UV_PROJECT_ENVIRONMENT; C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b/Scripts/python.exe -I -m pjdtools.env build cribbage" >&2
+    else
+        echo "commit-msg: the pinned environment $PY is not built, and the lock of C:/Users/pjdeb/src/cribbage/.pjd hashes to ${T:-nothing}, not to ab466cf5f03b, the environment's name, nor does this checkout's, so no command here builds it; PJ builds it from the .pjd folder whose uv.lock hashes to ab466cf5f03b, PJD standing for that folder, in Windows PowerShell 5.1 with: \$env:UV_PROJECT_ENVIRONMENT='C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b'; uv sync --locked --project PJD --python 'C:/Users/pjdeb/AppData/Local/Programs/Python/Python313/python.exe'; Remove-Item Env:UV_PROJECT_ENVIRONMENT; C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b/Scripts/python.exe -I -m pjdtools.env build cribbage --project PJD" >&2
+    fi
     exit 1
 fi
 exec "$PY" -I -m pjdtools.hooks.commit_msg "$@"

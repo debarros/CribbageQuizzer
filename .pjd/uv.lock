@@ -11,12 +11,12 @@ dependencies = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "pjdtools", specifier = "==0.13.0", index = "file:///C:/Users/pjdeb/src/.index" }]
+requires-dist = [{ name = "pjdtools", specifier = "==0.14.0", index = "file:///C:/Users/pjdeb/src/.index" }]
 
 [[package]]
 name = "pjdtools"
-version = "0.13.0"
+version = "0.14.0"
 source = { registry = "C:/Users/pjdeb/src/.index" }
 wheels = [
-    { path = "C:/Users/pjdeb/src/.index/pjdtools-0.13.0-py3-none-any.whl" },
+    { path = "C:/Users/pjdeb/src/.index/pjdtools-0.14.0-py3-none-any.whl" },
 ]

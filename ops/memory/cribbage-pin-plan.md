@@ -1,6 +1,6 @@
 ---
 name: cribbage-pin-plan
-description: "Where plan cribbage/pin (the Documents clone's next-to-last plan, cribbage/catch-up being its last: .gitattributes with * -text, the .pjd pin to pjdtools 0.13.0, its environment, the rendered project files and this committed store) and its records live, its Decisions 359 to 362, and what its planning measured: * -text makes five files read as modified until git read-tree HEAD and then git checkout-index -f -a have run, the guards now run a pinned wheel whose absence denies every Bash call, pjd adopt cannot make a first pin, and the adapter's battery, which exited 2 until the cutover made the trunk, runs as written since 2026-11-12"
+description: "Where plan cribbage/pin (the Documents clone's next-to-last plan, cribbage/catch-up being its last: .gitattributes with * -text, the .pjd pin to pjdtools 0.13.0, its environment, the rendered project files and this committed store) and its records live, its Decisions 359 to 362, and what its planning measured: * -text makes five files read as modified until git read-tree HEAD and then git checkout-index -f -a have run, the guards now run a pinned wheel whose absence denies every Bash call (every tool call since the pin moved to 0.14.0, until SessionStart's bootstrap builds it, which it does only from a uv.lock that hashes to its name), pjd adopt cannot make a first pin, and the adapter's battery, which exited 2 until the cutover made the trunk, runs as written since 2026-11-12"
 metadata:
   type: project
 ---
@@ -36,9 +36,14 @@ close-out closes, and then makes the hub `C:/Users/pjdeb/src/.hub/cribbage.git` 
   The R suite passes on the all-LF tree.
 - The guards of every session here now run `C:/Users/pjdeb/src/.envs/cribbage/<lockhash12>/Scripts/python.exe`, and
   the PreToolUse entries carry `onFailure: "block"`, so a missing or broken environment denies every Bash and
-  PowerShell call. It is rebuilt from a terminal with
-  `python -I -m pjdtools.env build cribbage --project <the checkout>/.pjd`; the rendered `.githooks/commit-msg`,
-  which runs from the cutover on, prints it without `--project`, which builds from the trunk's `.pjd`.
+  PowerShell call (under 0.13.0's render v2; since the pin moved to 0.14.0 by plan
+  cribbage/adopt-guard-and-coordination, render v4 adds the guard on every tool, so every tool call is denied, and
+  SessionStart, WorktreeCreate and WorktreeRemove run the registry row's base interpreter through `pjdtools.boot`,
+  which builds a missing environment first when the `uv.lock` that its `--project` names hashes to that environment's
+  name, and otherwise names the lock that it found and builds nothing). It is rebuilt from a terminal with
+  `python -I -m pjdtools.env build cribbage --project <the checkout>/.pjd`; the rendered `.githooks/commit-msg` names
+  the command that builds it (render v4: from the checkout's own `.pjd` when its lock is the one that the shim was
+  rendered from, else from the trunk's).
 - `pjd adopt` cannot make a first pin (its own docstring says so, and it refuses an unconverted repository and a tree
   outside `src/.wt/<repo>/`), so the pin is written by the plan's own steps: `.pjd/pyproject.toml`,
   `uv lock --offline`, `pjdtools.env build` from the global interpreter, then `pjd render` from the new environment.
@@ -49,7 +54,9 @@ close-out closes, and then makes the hub `C:/Users/pjdeb/src/.hub/cribbage.git` 
   `machine/cribbage-hub` made the trunk `C:/Users/pjdeb/src/cribbage` on 2026-11-12; since then it runs as written:
   `pjd run cribbage battery`, nothing appended, exited 0 and read `SAME` in a worktree on 2026-11-15.
 - A change to this repository's row of the machine's `repos.toml`, to whether `ops/memory/MEMORY.md` exists, or to
-  `.pjd/project.toml`'s `[permissions] allow`, changes the render (Decision 325A). `machine/cribbage-hub` flips
+  `.pjd/project.toml`'s `[permissions] allow`, changes the render (Decision 325A); from render v3 (pjdtools 0.13.1),
+  which 0.14.0's render v4 keeps, so does a change to the adapter's own entries, `[permissions]`, `[[hooks.<event>]]`
+  and `[githooks] pre-commit`. `machine/cribbage-hub` flips
   `converted` to true, which rewrites the land rule and the skill, so the first commit that lands through cribbage's
   hub must carry a fresh render or the gate's rule 8 refuses the push.
 - Until `machine/static-layer`, a session here runs the rendered hooks and the user-level ones both; their command

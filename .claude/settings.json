@@ -7,7 +7,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "C:/Users/pjdeb/src/.envs/cribbage/4bbec4431ca5/Scripts/python.exe",
+            "command": "C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b/Scripts/python.exe",
             "args": [
               "-I",
               "-m",
@@ -19,7 +19,7 @@
           },
           {
             "type": "command",
-            "command": "C:/Users/pjdeb/src/.envs/cribbage/4bbec4431ca5/Scripts/python.exe",
+            "command": "C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b/Scripts/python.exe",
             "args": [
               "-I",
               "-m",
@@ -35,7 +35,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "C:/Users/pjdeb/src/.envs/cribbage/4bbec4431ca5/Scripts/python.exe",
+            "command": "C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b/Scripts/python.exe",
             "args": [
               "-I",
               "-m",
@@ -47,18 +47,21 @@
         ]
       },
       {
-        "matcher": "Workflow",
+        "matcher": ".*",
         "hooks": [
           {
             "type": "command",
-            "command": "C:/Users/pjdeb/src/.envs/cribbage/4bbec4431ca5/Scripts/python.exe",
+            "command": "C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b/Scripts/python.exe",
             "args": [
               "-I",
-              "-m",
-              "pjdtools.hooks.workflow_agreement"
+              "-c",
+              "# pjdtools.hooks.guard, entered through pjdtools.boot.GUARD\nimport sys\ntry:\n    from pjdtools.hooks import guard\n    sys.exit(guard.main(sys.argv[1:]))\nexcept SystemExit:\n    raise\nexcept BaseException as exc:\n    sys.stderr.write('REFUSED by the guard bootstrap (%s: %s): the guard could not decide this call, so it is '\n                     'refused. PJ: in Windows PowerShell run %s -I -m pjdtools.hooks.guard --selftest; when it '\n                     'cannot import pjdtools, the pinned environment is cut short, and a /compact runs '\n                     'SessionStart, which completes it.' % (type(exc).__name__, exc, sys.executable))\n    sys.exit(2)\n",
+              "--repo",
+              "cribbage",
+              "--machine",
+              "C:/Users/pjdeb/src/machine"
             ],
             "timeout": 10,
-            "statusMessage": "checking agent prompts (math-book-analysis pitfall 126)",
             "onFailure": "block"
           }
         ]
@@ -70,7 +73,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "C:/Users/pjdeb/src/.envs/cribbage/4bbec4431ca5/Scripts/python.exe",
+            "command": "C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b/Scripts/python.exe",
             "args": [
               "-I",
               "-m",
@@ -85,7 +88,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "C:/Users/pjdeb/src/.envs/cribbage/4bbec4431ca5/Scripts/python.exe",
+            "command": "C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b/Scripts/python.exe",
             "args": [
               "-I",
               "-m",
@@ -102,7 +105,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "C:/Users/pjdeb/src/.envs/cribbage/4bbec4431ca5/Scripts/python.exe",
+            "command": "C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b/Scripts/python.exe",
             "args": [
               "-I",
               "-m",
@@ -117,7 +120,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "C:/Users/pjdeb/src/.envs/cribbage/4bbec4431ca5/Scripts/python.exe",
+            "command": "C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b/Scripts/python.exe",
             "args": [
               "-I",
               "-m",
@@ -133,17 +136,63 @@
         "hooks": [
           {
             "type": "command",
-            "command": "C:/Users/pjdeb/src/.envs/cribbage/4bbec4431ca5/Scripts/python.exe",
+            "command": "C:/Users/pjdeb/AppData/Local/Programs/Python/Python313/python.exe",
+            "args": [
+              "-I",
+              "-c",
+              "# pjdtools.hooks.session_start, entered through pjdtools.boot.SESSION: the pinned environment built first when it is missing\nimport hashlib, msvcrt, os, subprocess, sys, time\nt0 = time.monotonic()\nfor s in (sys.stdout, sys.stderr):\n    if s is not None:\n        s.reconfigure(encoding='utf-8', errors='backslashreplace')\na = sys.argv[1:]\ndef arg(n):\n    return a[a.index(n) + 1] if n in a and a.index(n) + 1 < len(a) else ''\nenv, repo, machine, project = arg('--env'), arg('--repo'), arg('--machine'), arg('--project')\nverb = arg('--verb')\ntry:\n    seconds = float(arg('--seconds') or 20)\nexcept ValueError:\n    seconds = 20.0\npy = os.path.join(env, 'Scripts', 'python.exe')\nlisting = os.path.join(env, 'pjd-env-files.txt')\ndata = sys.stdin.buffer.read()\nsaid = []\nevent = 'SessionStart'\ndef left():\n    return seconds - 1.0 - (time.monotonic() - t0)\ndef lock12():\n    try:\n        with open(os.path.join(project, 'uv.lock'), 'rb') as f:\n            return hashlib.sha256(f.read()).hexdigest()[:12]\n    except OSError:\n        return ''\ndef sq(s):\n    q = chr(39)\n    for c in (q, chr(8216), chr(8217), chr(8218), chr(8219)):\n        s = s.replace(c, c + c)\n    return q + s + q\ndef complete(where):\n    plain = all(c.isalnum() or c in ':._-' + chr(92) for c in py)\n    run = py if plain else '& ' + sq(py)\n    return ('$env:UV_PROJECT_ENVIRONMENT=' + sq(env) + '; uv sync --locked --project ' + sq(where)\n            + ' --python ' + sq(sys.executable) + '; Remove-Item Env:UV_PROJECT_ENVIRONMENT; ' + run\n            + ' -I -m pjdtools.env build ' + repo + ' --project ' + sq(where) + ' --machine ' + sq(machine))\ndef mismatch():\n    return ('pjd: the pinned environment ' + env + ' is not built, and the lock of ' + project + ' hashes to '\n            + (lock12() or 'nothing') + ', not to its name, so this start builds nothing and runs no '\n            + event + ' hook; PJ builds it from the .pjd folder whose uv.lock hashes to '\n            + os.path.basename(env) + ', PJD standing for that folder, in Windows PowerShell with: '\n            + complete('PJD'))\nif env and not (os.path.isfile(listing) and os.path.isfile(py)):\n    if lock12() != os.path.basename(env):\n        said.append(mismatch())\n    else:\n        try:\n            os.makedirs(os.path.dirname(env), exist_ok=True)\n            fd = os.open(env + '.building', os.O_RDWR | os.O_CREAT | os.O_BINARY)\n        except OSError as exc:\n            fd = None\n            said.append('pjd: the build lock ' + env + '.building could not be opened (' + type(exc).__name__\n                        + ': ' + str(exc) + '), so this start builds nothing and runs no ' + event + ' hook; PJ '\n                        'completes it in Windows PowerShell with: ' + complete(project))\n        had = False\n        while fd is not None and not had and left() > 4:\n            try:\n                msvcrt.locking(fd, msvcrt.LK_NBLCK, 1)\n                had = True\n            except OSError:\n                time.sleep(0.2)\n        built = os.path.isfile(listing) and os.path.isfile(py)\n        if had and not built and lock12() != os.path.basename(env):\n            said.append(mismatch())\n        elif had and not built:\n            e = {k: v for k, v in os.environ.items() if not k.startswith(('GIT_', 'VIRTUAL_ENV', 'UV_'))}\n            e['UV_PROJECT_ENVIRONMENT'] = env\n            step = 'uv sync --locked'\n            try:\n                r = subprocess.run(['uv', 'sync', '--locked', '--project', project, '--python', sys.executable],\n                                   env=e, capture_output=True, encoding='utf-8', errors='replace',\n                                   timeout=max(1.0, left() - 3))\n                if r.returncode == 0:\n                    step = 'pjdtools.env build'\n                    r = subprocess.run([py, '-I', '-m', 'pjdtools.env', 'build', repo, '--project', project,\n                                        '--machine', machine], capture_output=True, encoding='utf-8',\n                                       errors='replace', timeout=max(1.0, left() - 2))\n                if r.returncode != 0:\n                    tail = ' | '.join((r.stdout + r.stderr).strip().splitlines()[-3:])\n                    said.append('pjd: the pinned environment ' + env + ' could not be built (' + tail + '); PJ '\n                                'completes it in Windows PowerShell with: ' + complete(project))\n            except Exception as exc:\n                said.append('pjd: the pinned environment ' + env + ' could not be built (' + step + ': '\n                            + type(exc).__name__ + ': ' + str(exc) + '); PJ completes it in Windows PowerShell with: '\n                            + complete(project))\n        elif fd is not None and not had and not os.path.isfile(listing):\n            said.append('pjd: another start holds the build of ' + env + ' past this hook budget, so this start runs '\n                        'no ' + event + ' hook: ' + 'PJ runs /compact once it is built')\n        if had:\n            os.lseek(fd, 0, 0)\n            msvcrt.locking(fd, msvcrt.LK_UNLCK, 1)\n        if fd is not None:\n            os.close(fd)\n        if not said and not (os.path.isfile(listing) and os.path.isfile(py)):\n            gone = [w for w, p in (('its interpreter', py), ('its file list', listing)) if not os.path.isfile(p)]\n            said.append('pjd: the pinned environment ' + env + ' still lacks ' + ' and '.join(gone) + ', so this start '\n                        'runs no ' + event + ' hook; PJ completes it in Windows PowerShell with: ' + complete(project))\ncode = 1\nif os.path.isfile(py) and os.path.isfile(listing) and left() > 1:\n    cmd = [py, '-I', '-m', 'pjdtools.hooks.session_start'] + ([verb] if verb else []) + ['--repo', repo, '--machine', machine]\n    if True:\n        cmd += ['--spent', str(round(time.monotonic() - t0, 3))]\n    try:\n        r = subprocess.run(cmd, input=data, capture_output=True, timeout=max(1.0, left()))\n        sys.stdout.buffer.write(r.stdout)\n        sys.stdout.flush()\n        sys.stderr.buffer.write(r.stderr)\n        sys.stderr.flush()\n        code = r.returncode\n    except subprocess.TimeoutExpired:\n        said.append('pjd: pjdtools.hooks.session_start did not end within this hook budget of ' + str(seconds) + ' s')\nelif not said:\n    said.append('pjd: this hook budget of ' + str(seconds) + ' s was spent before ' + event + ' could run')\nfor line in said:\n    print(line, file=sys.stdout)\nsys.exit(0)\n",
+              "--repo",
+              "cribbage",
+              "--machine",
+              "C:/Users/pjdeb/src/machine",
+              "--env",
+              "C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b",
+              "--project",
+              "C:/Users/pjdeb/src/cribbage/.pjd",
+              "--seconds",
+              "20"
+            ],
+            "timeout": 20
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b/Scripts/python.exe",
             "args": [
               "-I",
               "-m",
-              "pjdtools.hooks.session_start",
+              "pjdtools.hooks.session_end",
               "--repo",
               "cribbage",
               "--machine",
               "C:/Users/pjdeb/src/machine"
             ],
-            "timeout": 20
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b/Scripts/python.exe",
+            "args": [
+              "-I",
+              "-m",
+              "pjdtools.hooks.stop_listing",
+              "--repo",
+              "cribbage",
+              "--machine",
+              "C:/Users/pjdeb/src/machine"
+            ],
+            "timeout": 10
           }
         ]
       }
@@ -153,16 +202,23 @@
         "hooks": [
           {
             "type": "command",
-            "command": "C:/Users/pjdeb/src/.envs/cribbage/4bbec4431ca5/Scripts/python.exe",
+            "command": "C:/Users/pjdeb/AppData/Local/Programs/Python/Python313/python.exe",
             "args": [
               "-I",
-              "-m",
-              "pjdtools.hooks.worktree",
+              "-c",
+              "# pjdtools.hooks.worktree, entered through pjdtools.boot.WORKTREE: the pinned environment built first when it is missing\nimport hashlib, msvcrt, os, subprocess, sys, time\nt0 = time.monotonic()\nfor s in (sys.stdout, sys.stderr):\n    if s is not None:\n        s.reconfigure(encoding='utf-8', errors='backslashreplace')\na = sys.argv[1:]\ndef arg(n):\n    return a[a.index(n) + 1] if n in a and a.index(n) + 1 < len(a) else ''\nenv, repo, machine, project = arg('--env'), arg('--repo'), arg('--machine'), arg('--project')\nverb = arg('--verb')\ntry:\n    seconds = float(arg('--seconds') or 60)\nexcept ValueError:\n    seconds = 60.0\npy = os.path.join(env, 'Scripts', 'python.exe')\nlisting = os.path.join(env, 'pjd-env-files.txt')\ndata = sys.stdin.buffer.read()\nsaid = []\nevent = ('WorktreeRemove' if verb == 'remove' else 'WorktreeCreate')\ndef left():\n    return seconds - 1.0 - (time.monotonic() - t0)\ndef lock12():\n    try:\n        with open(os.path.join(project, 'uv.lock'), 'rb') as f:\n            return hashlib.sha256(f.read()).hexdigest()[:12]\n    except OSError:\n        return ''\ndef sq(s):\n    q = chr(39)\n    for c in (q, chr(8216), chr(8217), chr(8218), chr(8219)):\n        s = s.replace(c, c + c)\n    return q + s + q\ndef complete(where):\n    plain = all(c.isalnum() or c in ':._-' + chr(92) for c in py)\n    run = py if plain else '& ' + sq(py)\n    return ('$env:UV_PROJECT_ENVIRONMENT=' + sq(env) + '; uv sync --locked --project ' + sq(where)\n            + ' --python ' + sq(sys.executable) + '; Remove-Item Env:UV_PROJECT_ENVIRONMENT; ' + run\n            + ' -I -m pjdtools.env build ' + repo + ' --project ' + sq(where) + ' --machine ' + sq(machine))\ndef mismatch():\n    return ('pjd: the pinned environment ' + env + ' is not built, and the lock of ' + project + ' hashes to '\n            + (lock12() or 'nothing') + ', not to its name, so this start builds nothing and runs no '\n            + event + ' hook; PJ builds it from the .pjd folder whose uv.lock hashes to '\n            + os.path.basename(env) + ', PJD standing for that folder, in Windows PowerShell with: '\n            + complete('PJD'))\nif env and not (os.path.isfile(listing) and os.path.isfile(py)):\n    if lock12() != os.path.basename(env):\n        said.append(mismatch())\n    else:\n        try:\n            os.makedirs(os.path.dirname(env), exist_ok=True)\n            fd = os.open(env + '.building', os.O_RDWR | os.O_CREAT | os.O_BINARY)\n        except OSError as exc:\n            fd = None\n            said.append('pjd: the build lock ' + env + '.building could not be opened (' + type(exc).__name__\n                        + ': ' + str(exc) + '), so this start builds nothing and runs no ' + event + ' hook; PJ '\n                        'completes it in Windows PowerShell with: ' + complete(project))\n        had = False\n        while fd is not None and not had and left() > 4:\n            try:\n                msvcrt.locking(fd, msvcrt.LK_NBLCK, 1)\n                had = True\n            except OSError:\n                time.sleep(0.2)\n        built = os.path.isfile(listing) and os.path.isfile(py)\n        if had and not built and lock12() != os.path.basename(env):\n            said.append(mismatch())\n        elif had and not built:\n            e = {k: v for k, v in os.environ.items() if not k.startswith(('GIT_', 'VIRTUAL_ENV', 'UV_'))}\n            e['UV_PROJECT_ENVIRONMENT'] = env\n            step = 'uv sync --locked'\n            try:\n                r = subprocess.run(['uv', 'sync', '--locked', '--project', project, '--python', sys.executable],\n                                   env=e, capture_output=True, encoding='utf-8', errors='replace',\n                                   timeout=max(1.0, left() - 3))\n                if r.returncode == 0:\n                    step = 'pjdtools.env build'\n                    r = subprocess.run([py, '-I', '-m', 'pjdtools.env', 'build', repo, '--project', project,\n                                        '--machine', machine], capture_output=True, encoding='utf-8',\n                                       errors='replace', timeout=max(1.0, left() - 2))\n                if r.returncode != 0:\n                    tail = ' | '.join((r.stdout + r.stderr).strip().splitlines()[-3:])\n                    said.append('pjd: the pinned environment ' + env + ' could not be built (' + tail + '); PJ '\n                                'completes it in Windows PowerShell with: ' + complete(project))\n            except Exception as exc:\n                said.append('pjd: the pinned environment ' + env + ' could not be built (' + step + ': '\n                            + type(exc).__name__ + ': ' + str(exc) + '); PJ completes it in Windows PowerShell with: '\n                            + complete(project))\n        elif fd is not None and not had and not os.path.isfile(listing):\n            said.append('pjd: another start holds the build of ' + env + ' past this hook budget, so this start runs '\n                        'no ' + event + ' hook: ' + ('its worktree stays until a later removal' if verb == 'remove' else 'PJ starts the session again once it is built'))\n        if had:\n            os.lseek(fd, 0, 0)\n            msvcrt.locking(fd, msvcrt.LK_UNLCK, 1)\n        if fd is not None:\n            os.close(fd)\n        if not said and not (os.path.isfile(listing) and os.path.isfile(py)):\n            gone = [w for w, p in (('its interpreter', py), ('its file list', listing)) if not os.path.isfile(p)]\n            said.append('pjd: the pinned environment ' + env + ' still lacks ' + ' and '.join(gone) + ', so this start '\n                        'runs no ' + event + ' hook; PJ completes it in Windows PowerShell with: ' + complete(project))\ncode = 1\nif os.path.isfile(py) and os.path.isfile(listing) and left() > 1:\n    cmd = [py, '-I', '-m', 'pjdtools.hooks.worktree'] + ([verb] if verb else []) + ['--repo', repo, '--machine', machine]\n    if False:\n        cmd += ['--spent', str(round(time.monotonic() - t0, 3))]\n    try:\n        r = subprocess.run(cmd, input=data, capture_output=True, timeout=max(1.0, left()))\n        sys.stdout.buffer.write(r.stdout)\n        sys.stdout.flush()\n        sys.stderr.buffer.write(r.stderr)\n        sys.stderr.flush()\n        code = r.returncode\n    except subprocess.TimeoutExpired:\n        said.append('pjd: pjdtools.hooks.worktree did not end within this hook budget of ' + str(seconds) + ' s')\nelif not said:\n    said.append('pjd: this hook budget of ' + str(seconds) + ' s was spent before ' + event + ' could run')\nfor line in said:\n    print(line, file=sys.stderr)\nsys.exit(code)\n",
+              "--verb",
               "create",
               "--repo",
               "cribbage",
               "--machine",
-              "C:/Users/pjdeb/src/machine"
+              "C:/Users/pjdeb/src/machine",
+              "--env",
+              "C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b",
+              "--project",
+              "C:/Users/pjdeb/src/cribbage/.pjd",
+              "--seconds",
+              "60"
             ],
             "timeout": 60
           }
@@ -174,16 +230,23 @@
         "hooks": [
           {
             "type": "command",
-            "command": "C:/Users/pjdeb/src/.envs/cribbage/4bbec4431ca5/Scripts/python.exe",
+            "command": "C:/Users/pjdeb/AppData/Local/Programs/Python/Python313/python.exe",
             "args": [
               "-I",
-              "-m",
-              "pjdtools.hooks.worktree",
+              "-c",
+              "# pjdtools.hooks.worktree, entered through pjdtools.boot.WORKTREE: the pinned environment built first when it is missing\nimport hashlib, msvcrt, os, subprocess, sys, time\nt0 = time.monotonic()\nfor s in (sys.stdout, sys.stderr):\n    if s is not None:\n        s.reconfigure(encoding='utf-8', errors='backslashreplace')\na = sys.argv[1:]\ndef arg(n):\n    return a[a.index(n) + 1] if n in a and a.index(n) + 1 < len(a) else ''\nenv, repo, machine, project = arg('--env'), arg('--repo'), arg('--machine'), arg('--project')\nverb = arg('--verb')\ntry:\n    seconds = float(arg('--seconds') or 60)\nexcept ValueError:\n    seconds = 60.0\npy = os.path.join(env, 'Scripts', 'python.exe')\nlisting = os.path.join(env, 'pjd-env-files.txt')\ndata = sys.stdin.buffer.read()\nsaid = []\nevent = ('WorktreeRemove' if verb == 'remove' else 'WorktreeCreate')\ndef left():\n    return seconds - 1.0 - (time.monotonic() - t0)\ndef lock12():\n    try:\n        with open(os.path.join(project, 'uv.lock'), 'rb') as f:\n            return hashlib.sha256(f.read()).hexdigest()[:12]\n    except OSError:\n        return ''\ndef sq(s):\n    q = chr(39)\n    for c in (q, chr(8216), chr(8217), chr(8218), chr(8219)):\n        s = s.replace(c, c + c)\n    return q + s + q\ndef complete(where):\n    plain = all(c.isalnum() or c in ':._-' + chr(92) for c in py)\n    run = py if plain else '& ' + sq(py)\n    return ('$env:UV_PROJECT_ENVIRONMENT=' + sq(env) + '; uv sync --locked --project ' + sq(where)\n            + ' --python ' + sq(sys.executable) + '; Remove-Item Env:UV_PROJECT_ENVIRONMENT; ' + run\n            + ' -I -m pjdtools.env build ' + repo + ' --project ' + sq(where) + ' --machine ' + sq(machine))\ndef mismatch():\n    return ('pjd: the pinned environment ' + env + ' is not built, and the lock of ' + project + ' hashes to '\n            + (lock12() or 'nothing') + ', not to its name, so this start builds nothing and runs no '\n            + event + ' hook; PJ builds it from the .pjd folder whose uv.lock hashes to '\n            + os.path.basename(env) + ', PJD standing for that folder, in Windows PowerShell with: '\n            + complete('PJD'))\nif env and not (os.path.isfile(listing) and os.path.isfile(py)):\n    if lock12() != os.path.basename(env):\n        said.append(mismatch())\n    else:\n        try:\n            os.makedirs(os.path.dirname(env), exist_ok=True)\n            fd = os.open(env + '.building', os.O_RDWR | os.O_CREAT | os.O_BINARY)\n        except OSError as exc:\n            fd = None\n            said.append('pjd: the build lock ' + env + '.building could not be opened (' + type(exc).__name__\n                        + ': ' + str(exc) + '), so this start builds nothing and runs no ' + event + ' hook; PJ '\n                        'completes it in Windows PowerShell with: ' + complete(project))\n        had = False\n        while fd is not None and not had and left() > 4:\n            try:\n                msvcrt.locking(fd, msvcrt.LK_NBLCK, 1)\n                had = True\n            except OSError:\n                time.sleep(0.2)\n        built = os.path.isfile(listing) and os.path.isfile(py)\n        if had and not built and lock12() != os.path.basename(env):\n            said.append(mismatch())\n        elif had and not built:\n            e = {k: v for k, v in os.environ.items() if not k.startswith(('GIT_', 'VIRTUAL_ENV', 'UV_'))}\n            e['UV_PROJECT_ENVIRONMENT'] = env\n            step = 'uv sync --locked'\n            try:\n                r = subprocess.run(['uv', 'sync', '--locked', '--project', project, '--python', sys.executable],\n                                   env=e, capture_output=True, encoding='utf-8', errors='replace',\n                                   timeout=max(1.0, left() - 3))\n                if r.returncode == 0:\n                    step = 'pjdtools.env build'\n                    r = subprocess.run([py, '-I', '-m', 'pjdtools.env', 'build', repo, '--project', project,\n                                        '--machine', machine], capture_output=True, encoding='utf-8',\n                                       errors='replace', timeout=max(1.0, left() - 2))\n                if r.returncode != 0:\n                    tail = ' | '.join((r.stdout + r.stderr).strip().splitlines()[-3:])\n                    said.append('pjd: the pinned environment ' + env + ' could not be built (' + tail + '); PJ '\n                                'completes it in Windows PowerShell with: ' + complete(project))\n            except Exception as exc:\n                said.append('pjd: the pinned environment ' + env + ' could not be built (' + step + ': '\n                            + type(exc).__name__ + ': ' + str(exc) + '); PJ completes it in Windows PowerShell with: '\n                            + complete(project))\n        elif fd is not None and not had and not os.path.isfile(listing):\n            said.append('pjd: another start holds the build of ' + env + ' past this hook budget, so this start runs '\n                        'no ' + event + ' hook: ' + ('its worktree stays until a later removal' if verb == 'remove' else 'PJ starts the session again once it is built'))\n        if had:\n            os.lseek(fd, 0, 0)\n            msvcrt.locking(fd, msvcrt.LK_UNLCK, 1)\n        if fd is not None:\n            os.close(fd)\n        if not said and not (os.path.isfile(listing) and os.path.isfile(py)):\n            gone = [w for w, p in (('its interpreter', py), ('its file list', listing)) if not os.path.isfile(p)]\n            said.append('pjd: the pinned environment ' + env + ' still lacks ' + ' and '.join(gone) + ', so this start '\n                        'runs no ' + event + ' hook; PJ completes it in Windows PowerShell with: ' + complete(project))\ncode = 1\nif os.path.isfile(py) and os.path.isfile(listing) and left() > 1:\n    cmd = [py, '-I', '-m', 'pjdtools.hooks.worktree'] + ([verb] if verb else []) + ['--repo', repo, '--machine', machine]\n    if False:\n        cmd += ['--spent', str(round(time.monotonic() - t0, 3))]\n    try:\n        r = subprocess.run(cmd, input=data, capture_output=True, timeout=max(1.0, left()))\n        sys.stdout.buffer.write(r.stdout)\n        sys.stdout.flush()\n        sys.stderr.buffer.write(r.stderr)\n        sys.stderr.flush()\n        code = r.returncode\n    except subprocess.TimeoutExpired:\n        said.append('pjd: pjdtools.hooks.worktree did not end within this hook budget of ' + str(seconds) + ' s')\nelif not said:\n    said.append('pjd: this hook budget of ' + str(seconds) + ' s was spent before ' + event + ' could run')\nfor line in said:\n    print(line, file=sys.stderr)\nsys.exit(code)\n",
+              "--verb",
               "remove",
               "--repo",
               "cribbage",
               "--machine",
-              "C:/Users/pjdeb/src/machine"
+              "C:/Users/pjdeb/src/machine",
+              "--env",
+              "C:/Users/pjdeb/src/.envs/cribbage/ab466cf5f03b",
+              "--project",
+              "C:/Users/pjdeb/src/cribbage/.pjd",
+              "--seconds",
+              "60"
             ],
             "timeout": 60
           }
